@@ -43,10 +43,10 @@ importers:
         specifier: ^2.6.9
         version: 2.6.9
       '@commitlint/cli':
-        specifier: ^21.2.4
+        specifier: ^21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.4)(typescript@7.0.2)
       '@commitlint/config-conventional':
-        specifier: ^21.2.4
+        specifier: ^21.3.0
         version: 21.3.0
       '@piro0919/biome-config':
         specifier: github:piro0919/biome-config#v1.1.0
@@ -55,7 +55,7 @@ importers:
         specifier: ^13.1.0
         version: 13.1.0
       '@tauri-apps/cli':
-        specifier: ^2.12.6
+        specifier: ^2.13.0
         version: 2.13.0
       '@testing-library/react':
         specifier: ^16.3.3
@@ -73,7 +73,7 @@ importers:
         specifier: ^21.0.4
         version: 21.0.4
       lefthook:
-        specifier: ^2.2.3
+        specifier: ^2.2.4
         version: 2.2.4
       secretlint:
         specifier: ^13.1.0
@@ -82,7 +82,7 @@ importers:
         specifier: ~7.0.2
         version: 7.0.2
       vite:
-        specifier: ^8.3.8
+        specifier: ^8.4.0
         version: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)
       vitest:
         specifier: ^5.1.2
