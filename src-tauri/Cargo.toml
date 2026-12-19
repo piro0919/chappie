@@ -48,7 +48,7 @@ kaldi-fbank-rust-kautism = "0.1"
 # Text tokenization for the multilingual-e5-small embedding model used
 # by rag.rs. HuggingFace's `tokenizers` crate loads a tokenizer.json
 # file (BPE / WordPiece / Unigram all supported).
-tokenizers = { version = "0.23.2", default-features = false, features = ["onig"] }
+tokenizers = { version = "1.0.0", default-features = false, features = ["onig"] }
 chrono = "0.4.45"
 chrono-tz = "0.10.4"
 urlencoding = "2.1.3"
